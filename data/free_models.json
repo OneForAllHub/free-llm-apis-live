@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T13:47:35Z",
-  "count": 13,
+  "updated_at": "2026-12-01T19:41:03Z",
+  "count": 14,
   "models": [
     {
       "id": "google/lyria-3-clip-preview",
@@ -63,6 +63,15 @@
       "context_length": 1000000,
       "modalities": "text, image, video",
       "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "scaledown/toolcall:free",
+      "name": "ScaleDown: Toolcall (free)",
+      "provider": "scaledown",
+      "context_length": 1000000,
+      "modalities": "text",
+      "url": "https://openrouter.ai/scaledown/toolcall:free",
       "status": "ACTIVE"
     },
     {
