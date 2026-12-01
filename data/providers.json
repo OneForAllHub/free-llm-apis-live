@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:52:06Z",
+  "updated_at": "2026-12-01T01:01:43Z",
   "count": 10,
   "providers": [
     {
@@ -10,7 +10,7 @@
       "openai_compat": "Yes",
       "notes": "Multiple :free LLMs, generous rate limits",
       "http_status": 200,
-      "latency_ms": 99,
+      "latency_ms": 105,
       "health": "UP"
     },
     {
@@ -21,7 +21,7 @@
       "openai_compat": "Yes",
       "notes": "Gemini Flash/Pro free tier",
       "http_status": 403,
-      "latency_ms": 82,
+      "latency_ms": 77,
       "health": "UP"
     },
     {
@@ -32,7 +32,7 @@
       "openai_compat": "Yes",
       "notes": "Ultra-fast LPU inference",
       "http_status": 401,
-      "latency_ms": 156,
+      "latency_ms": 189,
       "health": "UP"
     },
     {
@@ -42,8 +42,8 @@
       "auth": "API Key (Free tier)",
       "openai_compat": "Yes",
       "notes": "High-speed Llama & Qwen inference",
-      "http_status": 403,
-      "latency_ms": 160,
+      "http_status": 429,
+      "latency_ms": 101,
       "health": "UP"
     },
     {
@@ -54,7 +54,7 @@
       "openai_compat": "Yes",
       "notes": "Free prototyping with GitHub account",
       "http_status": 0,
-      "latency_ms": 62,
+      "latency_ms": 73,
       "health": "DOWN"
     },
     {
@@ -65,7 +65,7 @@
       "openai_compat": "Yes",
       "notes": "Free experiment tier with phone verification",
       "http_status": 401,
-      "latency_ms": 239,
+      "latency_ms": 261,
       "health": "UP"
     },
     {
@@ -76,7 +76,7 @@
       "openai_compat": "Yes",
       "notes": "Serverless inference credits",
       "http_status": 200,
-      "latency_ms": 121,
+      "latency_ms": 115,
       "health": "UP"
     },
     {
@@ -87,7 +87,7 @@
       "openai_compat": "Yes",
       "notes": "10,000 free neurons/day",
       "http_status": 200,
-      "latency_ms": 116,
+      "latency_ms": 132,
       "health": "UP"
     },
     {
@@ -98,7 +98,7 @@
       "openai_compat": "Yes",
       "notes": "Fast open-weights inference",
       "http_status": 200,
-      "latency_ms": 104,
+      "latency_ms": 98,
       "health": "UP"
     },
     {
@@ -109,7 +109,7 @@
       "openai_compat": "Yes",
       "notes": "Free developer inference credits",
       "http_status": 200,
-      "latency_ms": 9211,
+      "latency_ms": 8324,
       "health": "UP"
     }
   ]
