@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T01:50:01Z",
-  "count": 14,
+  "updated_at": "2026-12-03T08:02:35Z",
+  "count": 15,
   "models": [
     {
       "id": "google/lyria-3-clip-preview",
@@ -18,6 +18,15 @@
       "context_length": 1048576,
       "modalities": "text, image",
       "url": "https://openrouter.ai/google/lyria-3-pro-preview",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "provider": "particle-ai",
+      "context_length": 1048576,
+      "modalities": "text, image",
+      "url": "https://openrouter.ai/particle-ai/particle-1:free",
       "status": "ACTIVE"
     },
     {
