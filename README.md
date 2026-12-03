@@ -1,7 +1,7 @@
 # Free LLM APIs Live 🤖⚡
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--02T19%3A43%3A00Z-brightgreen?style=flat-square)
-![Free Models](https://img.shields.io/badge/Free%20Models-13-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--03T01%3A50%3A01Z-brightgreen?style=flat-square)
+![Free Models](https://img.shields.io/badge/Free%20Models-14-blue?style=flat-square)
 ![Providers Up](https://img.shields.io/badge/Providers%20Online-9%2F10-success?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
@@ -14,18 +14,18 @@
 
 | Health | Provider | HTTP | Latency | Auth | Notes |
 | --- | --- | ---: | ---: | --- | --- |
-| ✅ UP | [OpenRouter Free Models](https://openrouter.ai/models?max_price=0) | `200` | 162 ms | API Key (Free tier) | Multiple :free LLMs, generous rate limits |
-| ✅ UP | [Google AI Studio (Gemini)](https://ai.google.dev/) | `403` | 135 ms | API Key (Free tier) | Gemini Flash/Pro free tier |
-| ✅ UP | [Groq Cloud](https://console.groq.com/) | `401` | 265 ms | API Key (Free tier) | Ultra-fast LPU inference |
-| ✅ UP | [Cerebras Inference](https://cloud.cerebras.ai/) | `403` | 312 ms | API Key (Free tier) | High-speed Llama & Qwen inference |
-| ⚠️ DOWN | [GitHub Models](https://github.com/marketplace/models) | `0` | 60 ms | GitHub PAT | Free prototyping with GitHub account |
-| ✅ UP | [Mistral La Plateforme](https://console.mistral.ai/) | `401` | 262 ms | API Key (Experiment tier) | Free experiment tier with phone verification |
-| ✅ UP | [Hugging Face Inference](https://huggingface.co/docs/inference-providers) | `200` | 148 ms | HF Token | Serverless inference credits |
-| ✅ UP | [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) | `200` | 138 ms | Cloudflare API Token | 10,000 free neurons/day |
-| ✅ UP | [SambaNova Cloud](https://cloud.sambanova.ai/) | `200` | 254 ms | API Key (Free tier) | Fast open-weights inference |
-| ✅ UP | [NVIDIA NIM](https://build.nvidia.com/) | `200` | 9237 ms | API Key (Free credits) | Free developer inference credits |
+| ✅ UP | [OpenRouter Free Models](https://openrouter.ai/models?max_price=0) | `200` | 86 ms | API Key (Free tier) | Multiple :free LLMs, generous rate limits |
+| ✅ UP | [Google AI Studio (Gemini)](https://ai.google.dev/) | `403` | 70 ms | API Key (Free tier) | Gemini Flash/Pro free tier |
+| ✅ UP | [Groq Cloud](https://console.groq.com/) | `401` | 128 ms | API Key (Free tier) | Ultra-fast LPU inference |
+| ✅ UP | [Cerebras Inference](https://cloud.cerebras.ai/) | `403` | 111 ms | API Key (Free tier) | High-speed Llama & Qwen inference |
+| ⚠️ DOWN | [GitHub Models](https://github.com/marketplace/models) | `0` | 53 ms | GitHub PAT | Free prototyping with GitHub account |
+| ✅ UP | [Mistral La Plateforme](https://console.mistral.ai/) | `401` | 189 ms | API Key (Experiment tier) | Free experiment tier with phone verification |
+| ✅ UP | [Hugging Face Inference](https://huggingface.co/docs/inference-providers) | `200` | 132 ms | HF Token | Serverless inference credits |
+| ✅ UP | [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) | `200` | 87 ms | Cloudflare API Token | 10,000 free neurons/day |
+| ✅ UP | [SambaNova Cloud](https://cloud.sambanova.ai/) | `200` | 154 ms | API Key (Free tier) | Fast open-weights inference |
+| ✅ UP | [NVIDIA NIM](https://build.nvidia.com/) | `200` | 9168 ms | API Key (Free credits) | Free developer inference credits |
 
-## Active Free LLM Models (13)
+## Active Free LLM Models (14)
 
 | Model ID | Name | Vendor | Context Window | Modalities |
 | --- | --- | --- | ---: | --- |
@@ -39,7 +39,8 @@
 | `google/gemma-4-26b-a4b-it:free` | [Google: Gemma 4 26B A4B  (free)](https://openrouter.ai/google/gemma-4-26b-a4b-it:free) | `google` | 262,144 | image, text, video |
 | `google/gemma-4-31b-it:free` | [Google: Gemma 4 31B (free)](https://openrouter.ai/google/gemma-4-31b-it:free) | `google` | 262,144 | image, text, video |
 | `liquid/lfm-3-1.7b:free` | [LiquidAI: LFM3-1.7B (free)](https://openrouter.ai/liquid/lfm-3-1.7b:free) | `liquid` | 262,144 | text |
-| `recursive/flint-v1.0:free` | [Recursive: Flint (free)](https://openrouter.ai/recursive/flint-v1.0:free) | `recursive` | 262,144 | text |
+| `recursive/flint-v1.1:free` | [Recursive: Flint 1.1 (free)](https://openrouter.ai/recursive/flint-v1.1:free) | `recursive` | 262,144 | text |
+| `~recursive/flint-latest:free` | [Recursive: Flint Latest (free)](https://openrouter.ai/~recursive/flint-latest:free) | `~recursive` | 262,144 | text |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | [NVIDIA: Nemotron 3 Nano Omni (free)](https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free) | `nvidia` | 256,000 | text, audio, image, video |
 | `openrouter/free` | [Free Models Router](https://openrouter.ai/openrouter/free) | `openrouter` | 200,000 | text, image |
 

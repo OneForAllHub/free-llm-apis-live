@@ -9,6 +9,7 @@ scaledown/toolcall:free,ScaleDown: Toolcall (free),scaledown,1000000,text,https:
 google/gemma-4-26b-a4b-it:free,Google: Gemma 4 26B A4B  (free),google,262144,"image, text, video",https://openrouter.ai/google/gemma-4-26b-a4b-it:free,ACTIVE
 google/gemma-4-31b-it:free,Google: Gemma 4 31B (free),google,262144,"image, text, video",https://openrouter.ai/google/gemma-4-31b-it:free,ACTIVE
 liquid/lfm-3-1.7b:free,LiquidAI: LFM3-1.7B (free),liquid,262144,text,https://openrouter.ai/liquid/lfm-3-1.7b:free,ACTIVE
-recursive/flint-v1.0:free,Recursive: Flint (free),recursive,262144,text,https://openrouter.ai/recursive/flint-v1.0:free,ACTIVE
+recursive/flint-v1.1:free,Recursive: Flint 1.1 (free),recursive,262144,text,https://openrouter.ai/recursive/flint-v1.1:free,ACTIVE
+~recursive/flint-latest:free,Recursive: Flint Latest (free),~recursive,262144,text,https://openrouter.ai/~recursive/flint-latest:free,ACTIVE
 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,NVIDIA: Nemotron 3 Nano Omni (free),nvidia,256000,"text, audio, image, video",https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,ACTIVE
 openrouter/free,Free Models Router,openrouter,200000,"text, image",https://openrouter.ai/openrouter/free,ACTIVE

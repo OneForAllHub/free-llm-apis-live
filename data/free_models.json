@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T19:43:00Z",
-  "count": 13,
+  "updated_at": "2026-12-03T01:50:01Z",
+  "count": 14,
   "models": [
     {
       "id": "google/lyria-3-clip-preview",
@@ -93,12 +93,21 @@
       "status": "ACTIVE"
     },
     {
-      "id": "recursive/flint-v1.0:free",
-      "name": "Recursive: Flint (free)",
+      "id": "recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
       "provider": "recursive",
       "context_length": 262144,
       "modalities": "text",
-      "url": "https://openrouter.ai/recursive/flint-v1.0:free",
+      "url": "https://openrouter.ai/recursive/flint-v1.1:free",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "~recursive/flint-latest:free",
+      "name": "Recursive: Flint Latest (free)",
+      "provider": "~recursive",
+      "context_length": 262144,
+      "modalities": "text",
+      "url": "https://openrouter.ai/~recursive/flint-latest:free",
       "status": "ACTIVE"
     },
     {
