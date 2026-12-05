@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T00:54:02Z",
-  "count": 15,
+  "updated_at": "2026-12-05T06:51:17Z",
+  "count": 16,
   "models": [
     {
       "id": "google/lyria-3-clip-preview",
@@ -27,6 +27,15 @@
       "context_length": 1048576,
       "modalities": "text, image",
       "url": "https://openrouter.ai/particle-ai/particle-1:free",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "provider": "stealth",
+      "context_length": 1048576,
+      "modalities": "text, image, video, file, audio",
+      "url": "https://openrouter.ai/stealth/tinsel-alpha",
       "status": "ACTIVE"
     },
     {
